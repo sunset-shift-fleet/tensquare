@@ -14,7 +14,7 @@ import java.io.Serializable;
  * 2019/5/29
  * com.tensquare.search.pojo
  */
-@Document(indexName = "tensquare" ,type = "article")
+@Document(indexName = "tensquare")
 public class Article implements Serializable {
 
 	/**
